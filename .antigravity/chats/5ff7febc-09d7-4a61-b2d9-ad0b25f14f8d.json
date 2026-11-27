@@ -3,6 +3,31 @@
   "name": "سلام خودتو معرفی کن و قابلیت",
   "createdAt": "2026-11-27T22:50:12.783Z",
   "filename": "5ff7febc-09d7-4a61-b2d9-ad0b25f14f8d.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "58e12585-efc7-42ef-a73c-790fc4e149fa",
+      "role": "user",
+      "content": "توضیح بده به فارسی",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-11-27T22:56:57.867Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "4026f1a6-94e1-48ee-908a-0245c1efd08d",
+      "role": "agent",
+      "content": "سلام! دقیقاً مشخص نکردید چه چیزی را به فارسی توضیح بدهم — در پیام شما متنی نیست و در پوشهٔ پروژه (`/home/agent/workspace`) هم هنوز فایل کد یا پروژهٔ خاصی وجود ندارد (فقط فایل‌های اولیه مثل [.gitignore](file:///home/agent/workspace/.gitignore) و تنظیمات مخزن قرار دارند).\n\nلطفاً بفرمایید منظورتان کدام مورد است تا به فارسی برایتان توضیح دهم:\n1. **معرفی من و قابلیت‌هایم** (چه کارهایی می‌توانم در کدنویسی، دیباگ، ساخت وب‌سایت/پروژه و مدیریت فایل‌ها انجام دهم)\n2. **توضیح یک کد، خطا، متن یا مفهوم خاص** (کافی است آن را همین‌جا بفرستید)\n3. **شروع یا توضیح دربارهٔ پروژه‌ای که می‌خواهید بسازید**",
+      "status": "completed",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "58e12585-efc7-42ef-a73c-790fc4e149fa",
+      "created_at": "2026-11-27T22:57:15.847Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
 }
