@@ -52,6 +52,54 @@
       "created_at": "2026-11-27T23:25:34.426Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "12d692a1-abea-4930-9f0c-7bde730c8c0d",
+      "role": "user",
+      "content": "الان به کدوم پروژه دسترسی داری؟",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-11-27T23:26:02.397Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "07e72d16-d14f-4a9f-9260-c23d9a1dc6cf",
+      "role": "agent",
+      "content": "در حال حاضر به فضای کاری [workspace](file:///home/agent/workspace) دسترسی دارم.\n\nبا بررسی پوشه پروژه، الان **یک پروژه تازه و خالی** است و هنوز هیچ فایل کد یا صفحه‌ای در آن ساخته نشده است (فقط پوشه‌های مخفی سیستم و گیت مثل `.git`، `.antigravity` و فایل [.gitignore](file:///home/agent/workspace/.gitignore) در آن وجود دارد و به مخزن گیت‌هاب هم متصل نیست).\n\nهر پروژه‌ای که بخواهید—از یک وب‌سایت و اپلیکیشن وب گرفته تا اسکریپت یا ابزار—می‌توانیم همین‌جا از صفر بسازیم. چه چیزی دوست دارید بسازیم؟",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "12d692a1-abea-4930-9f0c-7bde730c8c0d",
+      "created_at": "2026-11-27T23:26:13.401Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "5f67a069-26bf-4562-9572-6d19d33a06da",
+      "role": "user",
+      "content": "من الان چطوری به پروژهای گرویتی وصل بشم",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-11-27T23:27:09.321Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "8491bfbe-8c3e-4986-8791-3007af864916",
+      "role": "agent",
+      "content": "بستگی دارد منظورتان اتصال **همین پروژه** به گیت‌هاب و سیستم خودتان باشد، یا دسترسی به **پروژه‌های دیگرِ Antigravity**:\n\n### ۱. اگر می‌خواهید همین پروژه را به گیت‌هاب و سیستم خودتان وصل کنید\nاین پروژه به‌صورت خودکار نگه داشته می‌شود و هنوز مخزن گیت‌هاب ندارد. برای اتصال آن:\n- **روی علامت GitHub در بالای صفحه چت بزنید** تا یک مخزن را به آن متصل کنید؛ با این کار کل تاریخچه پروژه شما به آن منتقل می‌شود و بعد می‌توانید آن را در سیستم خودتان باز کنید.\n\n### ۲. اگر منظورتان باز کردن پروژه‌های خودتان در محیط‌های Antigravity است\nمن در این گفتگو فقط به فضای کاری همین پروژه ([workspace](file:///home/agent/workspace)) دسترسی دارم و به فایل‌های روی سیستم شخصی شما دسترسی ندارم. روی کامپیوتر خودتان به این شکل می‌توانید به پروژه‌ها وصل شوید:\n- **اپلیکیشن دسکتاپ Antigravity 2.0:** از منوی سمت چپ (Left-hand Sidebar) وارد بخش **Projects** شوید تا بین پوشه‌ها و مخازن مختلف جابه‌جا شوید.\n- **Antigravity IDE:** پوشه پروژه یا مخزن مورد نظرتان را مستقیم داخل IDE باز کنید.\n- **خط فرمان (Antigravity CLI):** در ترمینال وارد پوشه پروژه شوید و دستور `agy` را اجرا کنید.\n\nاگر منظورتان کار مشخص دیگری است (مثلاً انتقال یک پروژه از جای دیگر به اینجا یا کار روی همین فضا)، بگویید دقیقاً چه کاری می‌خواهید انجام دهید تا راهنمایی‌تان کنم.",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "5f67a069-26bf-4562-9572-6d19d33a06da",
+      "created_at": "2026-11-27T23:27:26.549Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
